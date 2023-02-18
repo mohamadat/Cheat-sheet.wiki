@@ -1,0 +1,1 @@
+Pgadmin Host `host.docker.internal`
